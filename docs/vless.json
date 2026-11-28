@@ -1,11 +1,20 @@
 [
  {
+  "remark": "RO-jiakuan-opengw",
+  "sstp_host": "opengw.opengw.net",
+  "country": "Romania",
+  "exit_ip": "187.15.136.91",
+  "exit_isp": "GSL Networks Pty LTD",
+  "chain_ms": 2679,
+  "verified_at": "2026-11-28 21:14 UTC"
+ },
+ {
   "remark": "JP-jiakuan-laud",
   "sstp_host": "laud.opengw.net",
   "country": "Japan",
   "exit_ip": "186.247.39.57",
   "exit_isp": "PacketHub S.A.",
-  "chain_ms": 2098,
-  "verified_at": "2026-11-28 13:29 UTC"
+  "chain_ms": 2735,
+  "verified_at": "2026-11-28 21:14 UTC"
  }
 ]
