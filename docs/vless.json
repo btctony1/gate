@@ -1,20 +1,11 @@
 [
  {
-  "remark": "GD-jiakuan-diamondgnd",
-  "sstp_host": "diamondgnd.opengw.net",
-  "country": "Grenada",
-  "exit_ip": "74.122.88.200",
-  "exit_isp": "Columbus Communications Grenada Ltd.",
-  "chain_ms": 2180,
-  "verified_at": "2026-11-29 10:53 UTC"
- },
- {
-  "remark": "JP-jiakuan-2i6",
-  "sstp_host": "2i6.opengw.net",
-  "country": "Japan",
-  "exit_ip": "103.152.178.63",
-  "exit_isp": "Ayao Takata",
-  "chain_ms": 3512,
-  "verified_at": "2026-11-29 10:53 UTC"
+  "remark": "RO-jiakuan-opengw",
+  "sstp_host": "opengw.opengw.net",
+  "country": "Romania",
+  "exit_ip": "187.15.136.242",
+  "exit_isp": "GSL Networks Pty LTD",
+  "chain_ms": 10060,
+  "verified_at": "2026-11-29 19:05 UTC"
  }
 ]
