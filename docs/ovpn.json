@@ -1,63 +1,23 @@
 [
  {
-  "remark": "US-jiakuan-74.138.69.235",
-  "remote_host": "74.138.69.235",
-  "remote_port": 1372,
-  "country": "United States",
-  "exit_ip": "74.138.69.235",
-  "exit_isp": "Charter Communications",
-  "verified_at": "2026-11-30 23:35 UTC",
-  "file": "01-US-74.138.69.235.ovpn"
+  "remark": "JP-jiakuan-180.144.156.188",
+  "remote_host": "180.144.156.188",
+  "remote_port": 1621,
+  "country": "Japan",
+  "exit_ip": "180.144.156.188",
+  "exit_isp": "OPTAGE Inc.",
+  "verified_at": "2026-12-01 12:10 UTC",
+  "file": "01-JP-180.144.156.188.ovpn"
  },
  {
-  "remark": "KR-jiakuan-125.136.132.109",
-  "remote_host": "125.136.132.109",
-  "remote_port": 1589,
+  "remark": "KR-jiakuan-1.225.40.245",
+  "remote_host": "1.225.40.245",
+  "remote_port": 1308,
   "country": "Korea Republic of",
-  "exit_ip": "125.136.132.109",
-  "exit_isp": "Korea Telecom",
-  "verified_at": "2026-11-30 23:35 UTC",
-  "file": "02-KR-125.136.132.109.ovpn"
- },
- {
-  "remark": "KR-jiakuan-211.51.80.113",
-  "remote_host": "211.51.80.113",
-  "remote_port": 1737,
-  "country": "Korea Republic of",
-  "exit_ip": "211.51.80.113",
-  "exit_isp": "Korea Telecom",
-  "verified_at": "2026-11-30 23:35 UTC",
-  "file": "03-KR-211.51.80.113.ovpn"
- },
- {
-  "remark": "KR-jiakuan-118.33.212.232",
-  "remote_host": "118.33.212.232",
-  "remote_port": 995,
-  "country": "Korea Republic of",
-  "exit_ip": "14.53.158.56",
-  "exit_isp": "Korea Telecom",
-  "verified_at": "2026-11-30 23:35 UTC",
-  "file": "04-KR-118.33.212.232.ovpn"
- },
- {
-  "remark": "KR-jiakuan-121.159.143.36",
-  "remote_host": "121.159.143.36",
-  "remote_port": 995,
-  "country": "Korea Republic of",
-  "exit_ip": "119.203.61.190",
-  "exit_isp": "Korea Telecom",
-  "verified_at": "2026-11-30 23:35 UTC",
-  "file": "05-KR-121.159.143.36.ovpn"
- },
- {
-  "remark": "TH-jiakuan-27.130.170.114",
-  "remote_host": "27.130.170.114",
-  "remote_port": 1386,
-  "country": "Thailand",
-  "exit_ip": "27.130.170.114",
-  "exit_isp": "Advanced Wireless Network Company Limited",
-  "verified_at": "2026-11-30 23:35 UTC",
-  "file": "06-TH-27.130.170.114.ovpn"
+  "exit_ip": "1.225.40.245",
+  "exit_isp": "SK Broadband Co Ltd",
+  "verified_at": "2026-12-01 12:10 UTC",
+  "file": "02-KR-1.225.40.245.ovpn"
  },
  {
   "remark": "JP-jiakuan-124.47.100.213",
@@ -66,47 +26,97 @@
   "country": "Japan",
   "exit_ip": "124.47.100.213",
   "exit_isp": "Kurashiki Cable TV",
-  "verified_at": "2026-11-30 23:35 UTC",
-  "file": "07-JP-124.47.100.213.ovpn"
+  "verified_at": "2026-12-01 12:10 UTC",
+  "file": "03-JP-124.47.100.213.ovpn"
  },
  {
-  "remark": "KR-jiakuan-211.196.123.188",
-  "remote_host": "211.196.123.188",
+  "remark": "KR-jiakuan-58.120.95.249",
+  "remote_host": "58.120.95.249",
   "remote_port": 995,
   "country": "Korea Republic of",
-  "exit_ip": "119.205.53.241",
+  "exit_ip": "58.120.95.244",
+  "exit_isp": "SK Broadband Co Ltd",
+  "verified_at": "2026-12-01 12:10 UTC",
+  "file": "04-KR-58.120.95.249.ovpn"
+ },
+ {
+  "remark": "KR-jiakuan-203.239.240.22",
+  "remote_host": "203.239.240.22",
+  "remote_port": 995,
+  "country": "Korea Republic of",
+  "exit_ip": "121.137.126.84",
   "exit_isp": "Korea Telecom",
-  "verified_at": "2026-11-30 23:35 UTC",
-  "file": "08-KR-211.196.123.188.ovpn"
+  "verified_at": "2026-12-01 12:10 UTC",
+  "file": "05-KR-203.239.240.22.ovpn"
  },
  {
-  "remark": "KR-jiakuan-211.192.121.223",
-  "remote_host": "211.192.121.223",
-  "remote_port": 995,
+  "remark": "JP-jiakuan-115.179.206.241",
+  "remote_host": "115.179.206.241",
+  "remote_port": 443,
+  "country": "Japan",
+  "exit_ip": "187.15.135.39",
+  "exit_isp": "GSL Networks Pty LTD",
+  "verified_at": "2026-12-01 12:10 UTC",
+  "file": "06-JP-115.179.206.241.ovpn"
+ },
+ {
+  "remark": "KR-jiakuan-49.166.176.121",
+  "remote_host": "49.166.176.121",
+  "remote_port": 1410,
   "country": "Korea Republic of",
-  "exit_ip": "222.121.5.240",
+  "exit_ip": "49.166.176.121",
+  "exit_isp": "LG POWERCOMM",
+  "verified_at": "2026-12-01 12:10 UTC",
+  "file": "07-KR-49.166.176.121.ovpn"
+ },
+ {
+  "remark": "KR-jiakuan-220.121.88.62",
+  "remote_host": "220.121.88.62",
+  "remote_port": 1682,
+  "country": "Korea Republic of",
+  "exit_ip": "220.121.88.62",
   "exit_isp": "Korea Telecom",
-  "verified_at": "2026-11-30 23:35 UTC",
-  "file": "09-KR-211.192.121.223.ovpn"
+  "verified_at": "2026-12-01 12:10 UTC",
+  "file": "08-KR-220.121.88.62.ovpn"
  },
  {
-  "remark": "KR-jiakuan-106.250.211.122",
-  "remote_host": "106.250.211.122",
+  "remark": "KR-jiakuan-210.113.75.95",
+  "remote_host": "210.113.75.95",
   "remote_port": 995,
   "country": "Korea Republic of",
-  "exit_ip": "106.250.211.111",
-  "exit_isp": "LG DACOM Corporation",
-  "verified_at": "2026-11-30 23:35 UTC",
-  "file": "10-KR-106.250.211.122.ovpn"
+  "exit_ip": "210.113.75.76",
+  "exit_isp": "KORNET",
+  "verified_at": "2026-12-01 12:10 UTC",
+  "file": "09-KR-210.113.75.95.ovpn"
  },
  {
-  "remark": "VN-jiakuan-118.71.16.226",
-  "remote_host": "118.71.16.226",
-  "remote_port": 1956,
-  "country": "Viet Nam",
-  "exit_ip": "118.71.16.226",
-  "exit_isp": "Vietnam Internet Network Information Center",
-  "verified_at": "2026-11-30 23:35 UTC",
-  "file": "11-VN-118.71.16.226.ovpn"
+  "remark": "RU-jiakuan-2.61.14.8",
+  "remote_host": "2.61.14.8",
+  "remote_port": 1648,
+  "country": "Russian Federation",
+  "exit_ip": "2.61.14.8",
+  "exit_isp": "OJSC \"Sibirtelecom\"",
+  "verified_at": "2026-12-01 12:10 UTC",
+  "file": "10-RU-2.61.14.8.ovpn"
+ },
+ {
+  "remark": "KR-jiakuan-121.130.135.22",
+  "remote_host": "121.130.135.22",
+  "remote_port": 995,
+  "country": "Korea Republic of",
+  "exit_ip": "220.117.247.117",
+  "exit_isp": "Korea Telecom",
+  "verified_at": "2026-12-01 12:10 UTC",
+  "file": "11-KR-121.130.135.22.ovpn"
+ },
+ {
+  "remark": "JP-jiakuan-153.174.22.211",
+  "remote_host": "153.174.22.211",
+  "remote_port": 1394,
+  "country": "Japan",
+  "exit_ip": "153.174.22.211",
+  "exit_isp": "NTT Communications Corporation",
+  "verified_at": "2026-12-01 12:10 UTC",
+  "file": "12-JP-153.174.22.211.ovpn"
  }
 ]
