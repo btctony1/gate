@@ -1,11 +1,11 @@
 [
  {
-  "remark": "JP-jiakuan-laud",
-  "sstp_host": "laud.opengw.net",
-  "country": "Japan",
-  "exit_ip": "187.15.135.39",
+  "remark": "RO-jiakuan-opengw",
+  "sstp_host": "opengw.opengw.net",
+  "country": "Romania",
+  "exit_ip": "187.15.134.240",
   "exit_isp": "GSL Networks Pty LTD",
-  "chain_ms": 2745,
-  "verified_at": "2026-12-01 12:10 UTC"
+  "chain_ms": 1773,
+  "verified_at": "2026-12-02 11:06 UTC"
  }
 ]
