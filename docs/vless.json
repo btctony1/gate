@@ -3,10 +3,10 @@
   "remark": "RO-jiakuan-opengw",
   "sstp_host": "opengw.opengw.net",
   "country": "Romania",
-  "exit_ip": "187.15.135.88",
+  "exit_ip": "187.15.134.244",
   "exit_isp": "GSL Networks Pty LTD",
-  "chain_ms": 2336,
-  "verified_at": "2026-12-04 08:34 UTC"
+  "chain_ms": 2121,
+  "verified_at": "2026-12-04 17:21 UTC"
  },
  {
   "remark": "JP-jiakuan-2i6",
@@ -14,7 +14,7 @@
   "country": "Japan",
   "exit_ip": "103.152.178.63",
   "exit_isp": "Ayao Takata",
-  "chain_ms": 3827,
-  "verified_at": "2026-12-04 08:34 UTC"
+  "chain_ms": 2768,
+  "verified_at": "2026-12-04 17:21 UTC"
  }
 ]
