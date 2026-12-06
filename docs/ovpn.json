@@ -1,122 +1,122 @@
 [
  {
-  "remark": "MX-jiakuan-201.97.126.95",
-  "remote_host": "201.97.126.95",
-  "remote_port": 1768,
-  "country": "Mexico",
-  "exit_ip": "201.97.126.95",
-  "exit_isp": "Uninet S.A. de C.V.",
-  "verified_at": "2026-12-06 03:41 UTC",
-  "file": "01-MX-201.97.126.95.ovpn"
- },
- {
-  "remark": "JP-jiakuan-159.28.192.37",
-  "remote_host": "159.28.192.37",
-  "remote_port": 1921,
+  "remark": "JP-jiakuan-121.103.81.209",
+  "remote_host": "121.103.81.209",
+  "remote_port": 1354,
   "country": "Japan",
-  "exit_ip": "159.28.192.37",
+  "exit_ip": "121.103.81.209",
   "exit_isp": "Sony Network Communications Inc",
-  "verified_at": "2026-12-06 03:41 UTC",
-  "file": "02-JP-159.28.192.37.ovpn"
+  "verified_at": "2026-12-06 12:51 UTC",
+  "file": "01-JP-121.103.81.209.ovpn"
  },
  {
-  "remark": "JP-jiakuan-124.209.254.6",
-  "remote_host": "124.209.254.6",
-  "remote_port": 1628,
+  "remark": "JP-jiakuan-60.119.28.180",
+  "remote_host": "60.119.28.180",
+  "remote_port": 1702,
   "country": "Japan",
-  "exit_ip": "124.209.254.6",
-  "exit_isp": "DION (KDDI CORPORATION)",
-  "verified_at": "2026-12-06 03:41 UTC",
-  "file": "03-JP-124.209.254.6.ovpn"
- },
- {
-  "remark": "JP-jiakuan-153.125.118.19",
-  "remote_host": "153.125.118.19",
-  "remote_port": 1448,
-  "country": "Japan",
-  "exit_ip": "153.125.118.19",
-  "exit_isp": "Toyohashi Cable Network Inc.",
-  "verified_at": "2026-12-06 03:41 UTC",
-  "file": "04-JP-153.125.118.19.ovpn"
- },
- {
-  "remark": "JP-jiakuan-221.44.231.159",
-  "remote_host": "221.44.231.159",
-  "remote_port": 1612,
-  "country": "Japan",
-  "exit_ip": "221.44.231.159",
+  "exit_ip": "60.119.28.180",
   "exit_isp": "SoftBank Corp.",
-  "verified_at": "2026-12-06 03:41 UTC",
-  "file": "05-JP-221.44.231.159.ovpn"
+  "verified_at": "2026-12-06 12:51 UTC",
+  "file": "02-JP-60.119.28.180.ovpn"
  },
  {
-  "remark": "KR-jiakuan-59.27.95.241",
-  "remote_host": "59.27.95.241",
+  "remark": "JP-jiakuan-60.121.52.130",
+  "remote_host": "60.121.52.130",
+  "remote_port": 1945,
+  "country": "Japan",
+  "exit_ip": "60.121.52.130",
+  "exit_isp": "SoftBank Corp.",
+  "verified_at": "2026-12-06 12:51 UTC",
+  "file": "03-JP-60.121.52.130.ovpn"
+ },
+ {
+  "remark": "JP-jiakuan-126.1.52.210",
+  "remote_host": "126.1.52.210",
+  "remote_port": 1590,
+  "country": "Japan",
+  "exit_ip": "126.1.52.210",
+  "exit_isp": "SoftBank Corp.",
+  "verified_at": "2026-12-06 12:51 UTC",
+  "file": "04-JP-126.1.52.210.ovpn"
+ },
+ {
+  "remark": "KR-jiakuan-118.33.212.232",
+  "remote_host": "118.33.212.232",
   "remote_port": 995,
   "country": "Korea Republic of",
-  "exit_ip": "183.107.123.109",
+  "exit_ip": "14.53.158.56",
   "exit_isp": "Korea Telecom",
-  "verified_at": "2026-12-06 03:41 UTC",
-  "file": "06-KR-59.27.95.241.ovpn"
+  "verified_at": "2026-12-06 12:51 UTC",
+  "file": "05-KR-118.33.212.232.ovpn"
  },
  {
-  "remark": "KR-jiakuan-220.93.160.243",
-  "remote_host": "220.93.160.243",
+  "remark": "KR-jiakuan-211.226.227.10",
+  "remote_host": "211.226.227.10",
   "remote_port": 995,
   "country": "Korea Republic of",
-  "exit_ip": "221.156.47.46",
+  "exit_ip": "221.154.183.18",
   "exit_isp": "Korea Telecom",
-  "verified_at": "2026-12-06 03:41 UTC",
-  "file": "07-KR-220.93.160.243.ovpn"
+  "verified_at": "2026-12-06 12:51 UTC",
+  "file": "06-KR-211.226.227.10.ovpn"
  },
  {
-  "remark": "KR-jiakuan-183.96.121.105",
-  "remote_host": "183.96.121.105",
-  "remote_port": 1278,
+  "remark": "JP-jiakuan-59.136.192.205",
+  "remote_host": "59.136.192.205",
+  "remote_port": 1893,
+  "country": "Japan",
+  "exit_ip": "59.136.192.205",
+  "exit_isp": "Kddi Corporation",
+  "verified_at": "2026-12-06 12:51 UTC",
+  "file": "07-JP-59.136.192.205.ovpn"
+ },
+ {
+  "remark": "KR-jiakuan-59.26.32.47",
+  "remote_host": "59.26.32.47",
+  "remote_port": 995,
   "country": "Korea Republic of",
-  "exit_ip": "183.96.121.105",
+  "exit_ip": "125.138.124.225",
   "exit_isp": "Korea Telecom",
-  "verified_at": "2026-12-06 03:41 UTC",
-  "file": "08-KR-183.96.121.105.ovpn"
+  "verified_at": "2026-12-06 12:51 UTC",
+  "file": "08-KR-59.26.32.47.ovpn"
  },
  {
-  "remark": "KR-jiakuan-175.199.129.108",
-  "remote_host": "175.199.129.108",
-  "remote_port": 1985,
+  "remark": "KR-jiakuan-14.33.34.12",
+  "remote_host": "14.33.34.12",
+  "remote_port": 1470,
   "country": "Korea Republic of",
-  "exit_ip": "175.199.129.108",
+  "exit_ip": "14.33.34.12",
   "exit_isp": "Korea Telecom",
-  "verified_at": "2026-12-06 03:41 UTC",
-  "file": "09-KR-175.199.129.108.ovpn"
+  "verified_at": "2026-12-06 12:51 UTC",
+  "file": "09-KR-14.33.34.12.ovpn"
  },
  {
-  "remark": "KR-jiakuan-14.47.68.46",
-  "remote_host": "14.47.68.46",
-  "remote_port": 1215,
+  "remark": "KR-jiakuan-121.130.135.22",
+  "remote_host": "121.130.135.22",
+  "remote_port": 995,
   "country": "Korea Republic of",
-  "exit_ip": "14.47.68.46",
+  "exit_ip": "220.117.247.117",
   "exit_isp": "Korea Telecom",
-  "verified_at": "2026-12-06 03:41 UTC",
-  "file": "10-KR-14.47.68.46.ovpn"
+  "verified_at": "2026-12-06 12:51 UTC",
+  "file": "10-KR-121.130.135.22.ovpn"
  },
  {
-  "remark": "TH-jiakuan-58.136.74.191",
-  "remote_host": "58.136.74.191",
-  "remote_port": 1589,
-  "country": "Thailand",
-  "exit_ip": "58.136.74.191",
-  "exit_isp": "AIS-Fibre",
-  "verified_at": "2026-12-06 03:41 UTC",
-  "file": "11-TH-58.136.74.191.ovpn"
+  "remark": "KR-jiakuan-59.15.129.198",
+  "remote_host": "59.15.129.198",
+  "remote_port": 1551,
+  "country": "Korea Republic of",
+  "exit_ip": "59.15.129.198",
+  "exit_isp": "Korea Telecom",
+  "verified_at": "2026-12-06 12:51 UTC",
+  "file": "11-KR-59.15.129.198.ovpn"
  },
  {
-  "remark": "VN-jiakuan-42.113.231.8",
-  "remote_host": "42.113.231.8",
-  "remote_port": 1492,
-  "country": "Viet Nam",
-  "exit_ip": "42.113.231.8",
-  "exit_isp": "FPT Telecom Company",
-  "verified_at": "2026-12-06 03:41 UTC",
-  "file": "12-VN-42.113.231.8.ovpn"
+  "remark": "KR-jiakuan-211.194.138.171",
+  "remote_host": "211.194.138.171",
+  "remote_port": 1524,
+  "country": "Korea Republic of",
+  "exit_ip": "211.194.138.171",
+  "exit_isp": "Korea Telecom",
+  "verified_at": "2026-12-06 12:51 UTC",
+  "file": "12-KR-211.194.138.171.ovpn"
  }
 ]
