@@ -5,8 +5,17 @@
   "country": "Japan",
   "exit_ip": "187.15.134.163",
   "exit_isp": "GSL Networks Pty LTD",
-  "chain_ms": 2589,
-  "verified_at": "2026-12-06 12:51 UTC"
+  "chain_ms": 1983,
+  "verified_at": "2026-12-06 21:07 UTC"
+ },
+ {
+  "remark": "GD-jiakuan-diamondgnd",
+  "sstp_host": "diamondgnd.opengw.net",
+  "country": "Grenada",
+  "exit_ip": "74.122.88.200",
+  "exit_isp": "Columbus Communications Grenada Ltd.",
+  "chain_ms": 2453,
+  "verified_at": "2026-12-06 21:07 UTC"
  },
  {
   "remark": "JP-jiakuan-2i6",
@@ -14,7 +23,16 @@
   "country": "Japan",
   "exit_ip": "103.152.178.63",
   "exit_isp": "Ayao Takata",
-  "chain_ms": 2722,
-  "verified_at": "2026-12-06 12:51 UTC"
+  "chain_ms": 2685,
+  "verified_at": "2026-12-06 21:07 UTC"
+ },
+ {
+  "remark": "HR-jiakuan-vpn794198887",
+  "sstp_host": "vpn794198887.opengw.net",
+  "country": "Croatia (LOCAL Name: Hrvatska)",
+  "exit_ip": "150.40.105.3",
+  "exit_isp": "MAXKO d.o.o.",
+  "chain_ms": 2982,
+  "verified_at": "2026-12-06 21:07 UTC"
  }
 ]
