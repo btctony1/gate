@@ -1,38 +1,11 @@
 [
  {
-  "remark": "JP-jiakuan-laud",
-  "sstp_host": "laud.opengw.net",
-  "country": "Japan",
-  "exit_ip": "187.15.134.163",
-  "exit_isp": "GSL Networks Pty LTD",
-  "chain_ms": 1983,
-  "verified_at": "2026-12-06 21:07 UTC"
- },
- {
-  "remark": "GD-jiakuan-diamondgnd",
-  "sstp_host": "diamondgnd.opengw.net",
-  "country": "Grenada",
-  "exit_ip": "74.122.88.200",
-  "exit_isp": "Columbus Communications Grenada Ltd.",
-  "chain_ms": 2453,
-  "verified_at": "2026-12-06 21:07 UTC"
- },
- {
-  "remark": "JP-jiakuan-2i6",
-  "sstp_host": "2i6.opengw.net",
-  "country": "Japan",
-  "exit_ip": "103.152.178.63",
-  "exit_isp": "Ayao Takata",
-  "chain_ms": 2685,
-  "verified_at": "2026-12-06 21:07 UTC"
- },
- {
-  "remark": "HR-jiakuan-vpn794198887",
-  "sstp_host": "vpn794198887.opengw.net",
-  "country": "Croatia (LOCAL Name: Hrvatska)",
-  "exit_ip": "150.40.105.3",
-  "exit_isp": "MAXKO d.o.o.",
-  "chain_ms": 2982,
-  "verified_at": "2026-12-06 21:07 UTC"
+  "remark": "RO-jiakuan-opengw",
+  "sstp_host": "opengw.opengw.net",
+  "country": "Romania",
+  "exit_ip": "186.247.39.73",
+  "exit_isp": "PacketHub S.A.",
+  "chain_ms": 2915,
+  "verified_at": "2026-12-07 02:27 UTC"
  }
 ]
