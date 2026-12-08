@@ -1,20 +1,11 @@
 [
  {
-  "remark": "HR-jiakuan-vpn118469396",
-  "sstp_host": "vpn118469396.opengw.net",
-  "country": "Croatia (LOCAL Name: Hrvatska)",
-  "exit_ip": "150.40.105.23",
-  "exit_isp": "MAXKO d.o.o.",
-  "chain_ms": 2530,
-  "verified_at": "2026-12-08 01:02 UTC"
- },
- {
-  "remark": "JP-jiakuan-2i6",
-  "sstp_host": "2i6.opengw.net",
+  "remark": "JP-jiakuan-laud",
+  "sstp_host": "laud.opengw.net",
   "country": "Japan",
-  "exit_ip": "103.152.178.63",
-  "exit_isp": "Ayao Takata",
-  "chain_ms": 4083,
-  "verified_at": "2026-12-08 01:02 UTC"
+  "exit_ip": "187.15.134.163",
+  "exit_isp": "GSL Networks Pty LTD",
+  "chain_ms": 2901,
+  "verified_at": "2026-12-08 11:37 UTC"
  }
 ]

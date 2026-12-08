@@ -3,43 +3,45 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VPN Gate 家宽节点</title></head><body>
 <h1>VPN Gate 家宽节点（自动更新）</h1>
-<p>更新时间：2026-12-08 01:02 UTC</p>
+<p>更新时间：2026-12-08 11:37 UTC</p>
 <h2>家宽 VLESS 节点（SSTP 链式 · 全链路实测）</h2>
-<p><a href="vless.txt">vless.txt</a> — 2 条家宽 VLESS 节点。每条都经过全链路实测：真实流量经 CF 入口 + SSTP 链到该服务器出网，下表出口 IP 为实测值且已核为住宅运营商（非机房/非学术网）。</p>
+<p><a href="vless.txt">vless.txt</a> — 1 条家宽 VLESS 节点。每条都经过全链路实测：真实流量经 CF 入口 + SSTP 链到该服务器出网，下表出口 IP 为实测值且已核为住宅运营商（非机房/非学术网）。</p>
 <table border="1" cellspacing="0" cellpadding="6">
 <tr><th>#</th><th>国家</th><th>家宽服务器（SSTP）</th><th>实测出口 IP</th><th>出口运营商</th><th>链路耗时</th></tr>
-<tr><td>1</td><td>HR Croatia (LOCAL Name: Hrvatska)</td><td>vpn118469396.opengw.net</td><td>150.40.105.23</td><td>MAXKO d.o.o.</td><td>2530 ms</td></tr>
-<tr><td>2</td><td>JP Japan</td><td>2i6.opengw.net</td><td>103.152.178.63</td><td>Ayao Takata</td><td>4083 ms</td></tr>
+<tr><td>1</td><td>JP Japan</td><td>laud.opengw.net</td><td>187.15.134.163</td><td>GSL Networks Pty LTD</td><td>2901 ms</td></tr>
 </table>
 <h2>OpenVPN 家宽节点（出口实测）</h2>
-<p>9 条 OpenVPN 配置经过真实隧道出口实测：检测机实际连上该服务器后从隧道内测得出口 IP，下表出口 IP 为实测值且已核为住宅运营商（非机房/非学术网）。</p>
+<p>12 条 OpenVPN 配置经过真实隧道出口实测：检测机实际连上该服务器后从隧道内测得出口 IP，下表出口 IP 为实测值且已核为住宅运营商（非机房/非学术网）。</p>
 <table border="1" cellspacing="0" cellpadding="6">
 <tr><th>#</th><th>国家</th><th>服务器</th><th>实测出口 IP</th><th>出口运营商</th><th>配置</th></tr>
-<tr><td>1</td><td>KR Korea Republic of</td><td>211.185.182.197</td><td>211.185.182.197</td><td>Korea Telecom</td><td><a href="ovpn-verified/01-KR-211.185.182.197.ovpn">直连</a> · <a href="ovpn-verified-chain/01-KR-211.185.182.197.ovpn">链式</a></td></tr>
-<tr><td>2</td><td>KR Korea Republic of</td><td>182.220.175.195</td><td>182.220.175.195</td><td>LG POWERCOMM</td><td><a href="ovpn-verified/02-KR-182.220.175.195.ovpn">直连</a> · <a href="ovpn-verified-chain/02-KR-182.220.175.195.ovpn">链式</a></td></tr>
-<tr><td>3</td><td>KR Korea Republic of</td><td>211.51.111.68</td><td>211.51.111.68</td><td>Korea Telecom</td><td><a href="ovpn-verified/03-KR-211.51.111.68.ovpn">直连</a> · <a href="ovpn-verified-chain/03-KR-211.51.111.68.ovpn">链式</a></td></tr>
-<tr><td>4</td><td>KR Korea Republic of</td><td>118.35.173.157</td><td>118.35.173.157</td><td>Korea Telecom</td><td><a href="ovpn-verified/04-KR-118.35.173.157.ovpn">直连</a> · <a href="ovpn-verified-chain/04-KR-118.35.173.157.ovpn">链式</a></td></tr>
-<tr><td>5</td><td>TH Thailand</td><td>49.48.68.185</td><td>49.48.68.185</td><td>Advanced Wireless Network Company Limited</td><td><a href="ovpn-verified/05-TH-49.48.68.185.ovpn">直连</a> · <a href="ovpn-verified-chain/05-TH-49.48.68.185.ovpn">链式</a></td></tr>
-<tr><td>6</td><td>KR Korea Republic of</td><td>59.6.114.202</td><td>59.6.114.202</td><td>Korea Telecom</td><td><a href="ovpn-verified/06-KR-59.6.114.202.ovpn">直连</a> · <a href="ovpn-verified-chain/06-KR-59.6.114.202.ovpn">链式</a></td></tr>
-<tr><td>7</td><td>KR Korea Republic of</td><td>182.218.110.162</td><td>182.218.110.133</td><td>LG POWERCOMM</td><td><a href="ovpn-verified/07-KR-182.218.110.162.ovpn">直连</a> · <a href="ovpn-verified-chain/07-KR-182.218.110.162.ovpn">链式</a></td></tr>
-<tr><td>8</td><td>KR Korea Republic of</td><td>211.198.239.248</td><td>211.198.239.248</td><td>Korea Telecom</td><td><a href="ovpn-verified/08-KR-211.198.239.248.ovpn">直连</a> · <a href="ovpn-verified-chain/08-KR-211.198.239.248.ovpn">链式</a></td></tr>
-<tr><td>9</td><td>ID Indonesia</td><td>118.137.222.144</td><td>118.137.222.144</td><td>Linknet-Fastnet ASN</td><td><a href="ovpn-verified/09-ID-118.137.222.144.ovpn">直连</a> · <a href="ovpn-verified-chain/09-ID-118.137.222.144.ovpn">链式</a></td></tr>
+<tr><td>1</td><td>US United States</td><td>74.105.237.161</td><td>74.105.237.161</td><td>Verizon Business</td><td><a href="ovpn-verified/01-US-74.105.237.161.ovpn">直连</a> · <a href="ovpn-verified-chain/01-US-74.105.237.161.ovpn">链式</a></td></tr>
+<tr><td>2</td><td>JP Japan</td><td>125.49.19.133</td><td>125.49.19.133</td><td>DION (KDDI CORPORATION)</td><td><a href="ovpn-verified/02-JP-125.49.19.133.ovpn">直连</a> · <a href="ovpn-verified-chain/02-JP-125.49.19.133.ovpn">链式</a></td></tr>
+<tr><td>3</td><td>JP Japan</td><td>118.156.88.5</td><td>118.156.88.5</td><td>Kddi Corporation</td><td><a href="ovpn-verified/03-JP-118.156.88.5.ovpn">直连</a> · <a href="ovpn-verified-chain/03-JP-118.156.88.5.ovpn">链式</a></td></tr>
+<tr><td>4</td><td>RO Romania</td><td>217.138.212.62</td><td>186.247.39.73</td><td>PacketHub S.A.</td><td><a href="ovpn-verified/04-RO-217.138.212.62.ovpn">直连</a> · <a href="ovpn-verified-chain/04-RO-217.138.212.62.ovpn">链式</a></td></tr>
+<tr><td>5</td><td>KR Korea Republic of</td><td>59.24.63.227</td><td>119.202.11.122</td><td>Korea Telecom</td><td><a href="ovpn-verified/05-KR-59.24.63.227.ovpn">直连</a> · <a href="ovpn-verified-chain/05-KR-59.24.63.227.ovpn">链式</a></td></tr>
+<tr><td>6</td><td>JP Japan</td><td>160.86.199.142</td><td>160.86.199.142</td><td>Sony Network Communications Inc</td><td><a href="ovpn-verified/06-JP-160.86.199.142.ovpn">直连</a> · <a href="ovpn-verified-chain/06-JP-160.86.199.142.ovpn">链式</a></td></tr>
+<tr><td>7</td><td>JP Japan</td><td>106.157.225.148</td><td>106.157.225.148</td><td>Kddi Corporation</td><td><a href="ovpn-verified/07-JP-106.157.225.148.ovpn">直连</a> · <a href="ovpn-verified-chain/07-JP-106.157.225.148.ovpn">链式</a></td></tr>
+<tr><td>8</td><td>KR Korea Republic of</td><td>203.228.110.251</td><td>203.228.110.251</td><td>Korea Telecom</td><td><a href="ovpn-verified/08-KR-203.228.110.251.ovpn">直连</a> · <a href="ovpn-verified-chain/08-KR-203.228.110.251.ovpn">链式</a></td></tr>
+<tr><td>9</td><td>KR Korea Republic of</td><td>222.109.43.210</td><td>183.96.45.1</td><td>Korea Telecom</td><td><a href="ovpn-verified/09-KR-222.109.43.210.ovpn">直连</a> · <a href="ovpn-verified-chain/09-KR-222.109.43.210.ovpn">链式</a></td></tr>
+<tr><td>10</td><td>JP Japan</td><td>120.75.221.37</td><td>120.75.221.37</td><td>Sony Network Communications Inc.</td><td><a href="ovpn-verified/10-JP-120.75.221.37.ovpn">直连</a> · <a href="ovpn-verified-chain/10-JP-120.75.221.37.ovpn">链式</a></td></tr>
+<tr><td>11</td><td>JP Japan</td><td>120.74.54.109</td><td>120.74.54.109</td><td>Sony Network Communications Inc</td><td><a href="ovpn-verified/11-JP-120.74.54.109.ovpn">直连</a> · <a href="ovpn-verified-chain/11-JP-120.74.54.109.ovpn">链式</a></td></tr>
+<tr><td>12</td><td>KR Korea Republic of</td><td>58.233.215.69</td><td>211.214.108.143</td><td>SK Broadband Co Ltd</td><td><a href="ovpn-verified/12-KR-58.233.215.69.ovpn">直连</a> · <a href="ovpn-verified-chain/12-KR-58.233.215.69.ovpn">链式</a></td></tr>
 </table>
 <h2>OpenVPN 节点（仅连通性测试）</h2>
 <p>直连 = OpenVPN 应用直接导入；链式 = 先在本机开着 VLESS 客户端（SOCKS 10808）再导入链式配置。</p>
 <table border="1" cellspacing="0" cellpadding="6">
 <tr><th>#</th><th>国家</th><th>服务器</th><th>速度</th><th>列表Ping</th><th>实测</th><th>配置</th></tr>
-<tr><td>1</td><td>UA Ukraine</td><td>31.43.129.131</td><td>36.9 Mbps</td><td>14 ms</td><td>129 ms</td><td><a href="ovpn/01-UA-31.43.129.131.ovpn">直连</a> · <a href="ovpn-chain/01-UA-31.43.129.131.ovpn">链式</a></td></tr>
-<tr><td>2</td><td>JP Japan</td><td>126.71.89.132</td><td>679.1 Mbps</td><td>3 ms</td><td>154 ms</td><td><a href="ovpn/02-JP-126.71.89.132.ovpn">直连</a> · <a href="ovpn-chain/02-JP-126.71.89.132.ovpn">链式</a></td></tr>
-<tr><td>3</td><td>JP Japan</td><td>106.161.41.4</td><td>2398.7 Mbps</td><td>2 ms</td><td>161 ms</td><td><a href="ovpn/03-JP-106.161.41.4.ovpn">直连</a> · <a href="ovpn-chain/03-JP-106.161.41.4.ovpn">链式</a></td></tr>
-<tr><td>4</td><td>JP Japan</td><td>219.100.37.32</td><td>791.7 Mbps</td><td>8 ms</td><td>157 ms</td><td><a href="ovpn/04-JP-219.100.37.32.ovpn">直连</a> · <a href="ovpn-chain/04-JP-219.100.37.32.ovpn">链式</a></td></tr>
-<tr><td>5</td><td>JP Japan</td><td>219.100.37.162</td><td>406.7 Mbps</td><td>14 ms</td><td>151 ms</td><td><a href="ovpn/05-JP-219.100.37.162.ovpn">直连</a> · <a href="ovpn-chain/05-JP-219.100.37.162.ovpn">链式</a></td></tr>
-<tr><td>6</td><td>JP Japan</td><td>219.100.37.29</td><td>331.0 Mbps</td><td>10 ms</td><td>156 ms</td><td><a href="ovpn/06-JP-219.100.37.29.ovpn">直连</a> · <a href="ovpn-chain/06-JP-219.100.37.29.ovpn">链式</a></td></tr>
-<tr><td>7</td><td>JP Japan</td><td>219.100.37.56</td><td>322.6 Mbps</td><td>17 ms</td><td>150 ms</td><td><a href="ovpn/07-JP-219.100.37.56.ovpn">直连</a> · <a href="ovpn-chain/07-JP-219.100.37.56.ovpn">链式</a></td></tr>
-<tr><td>8</td><td>JP Japan</td><td>106.156.229.156</td><td>787.8 Mbps</td><td>10 ms</td><td>159 ms</td><td><a href="ovpn/08-JP-106.156.229.156.ovpn">直连</a> · <a href="ovpn-chain/08-JP-106.156.229.156.ovpn">链式</a></td></tr>
-<tr><td>9</td><td>JP Japan</td><td>219.100.37.15</td><td>877.0 Mbps</td><td>22 ms</td><td>148 ms</td><td><a href="ovpn/09-JP-219.100.37.15.ovpn">直连</a> · <a href="ovpn-chain/09-JP-219.100.37.15.ovpn">链式</a></td></tr>
-<tr><td>10</td><td>JP Japan</td><td>59.129.41.98</td><td>781.1 Mbps</td><td>4 ms</td><td>166 ms</td><td><a href="ovpn/10-JP-59.129.41.98.ovpn">直连</a> · <a href="ovpn-chain/10-JP-59.129.41.98.ovpn">链式</a></td></tr>
-<tr><td>11</td><td>JP Japan</td><td>219.100.37.169</td><td>346.7 Mbps</td><td>17 ms</td><td>153 ms</td><td><a href="ovpn/11-JP-219.100.37.169.ovpn">直连</a> · <a href="ovpn-chain/11-JP-219.100.37.169.ovpn">链式</a></td></tr>
-<tr><td>12</td><td>JP Japan</td><td>219.100.37.113</td><td>1234.8 Mbps</td><td>14 ms</td><td>157 ms</td><td><a href="ovpn/12-JP-219.100.37.113.ovpn">直连</a> · <a href="ovpn-chain/12-JP-219.100.37.113.ovpn">链式</a></td></tr>
+<tr><td>1</td><td>US United States</td><td>74.105.237.161</td><td>98.1 Mbps</td><td>8 ms</td><td>22 ms</td><td><a href="ovpn/01-US-74.105.237.161.ovpn">直连</a> · <a href="ovpn-chain/01-US-74.105.237.161.ovpn">链式</a></td></tr>
+<tr><td>2</td><td>JP Japan</td><td>118.156.88.5</td><td>875.9 Mbps</td><td>3 ms</td><td>163 ms</td><td><a href="ovpn/02-JP-118.156.88.5.ovpn">直连</a> · <a href="ovpn-chain/02-JP-118.156.88.5.ovpn">链式</a></td></tr>
+<tr><td>3</td><td>JP Japan</td><td>125.49.19.133</td><td>969.6 Mbps</td><td>2 ms</td><td>171 ms</td><td><a href="ovpn/03-JP-125.49.19.133.ovpn">直连</a> · <a href="ovpn-chain/03-JP-125.49.19.133.ovpn">链式</a></td></tr>
+<tr><td>4</td><td>JP Japan</td><td>118.154.24.167</td><td>748.7 Mbps</td><td>3 ms</td><td>171 ms</td><td><a href="ovpn/04-JP-118.154.24.167.ovpn">直连</a> · <a href="ovpn-chain/04-JP-118.154.24.167.ovpn">链式</a></td></tr>
+<tr><td>5</td><td>JP Japan</td><td>219.100.37.9</td><td>185.7 Mbps</td><td>8 ms</td><td>168 ms</td><td><a href="ovpn/05-JP-219.100.37.9.ovpn">直连</a> · <a href="ovpn-chain/05-JP-219.100.37.9.ovpn">链式</a></td></tr>
+<tr><td>6</td><td>JP Japan</td><td>120.75.221.37</td><td>966.9 Mbps</td><td>3 ms</td><td>175 ms</td><td><a href="ovpn/06-JP-120.75.221.37.ovpn">直连</a> · <a href="ovpn-chain/06-JP-120.75.221.37.ovpn">链式</a></td></tr>
+<tr><td>7</td><td>JP Japan</td><td>106.157.225.148</td><td>607.3 Mbps</td><td>6 ms</td><td>172 ms</td><td><a href="ovpn/07-JP-106.157.225.148.ovpn">直连</a> · <a href="ovpn-chain/07-JP-106.157.225.148.ovpn">链式</a></td></tr>
+<tr><td>8</td><td>JP Japan</td><td>219.100.37.93</td><td>215.8 Mbps</td><td>14 ms</td><td>167 ms</td><td><a href="ovpn/08-JP-219.100.37.93.ovpn">直连</a> · <a href="ovpn-chain/08-JP-219.100.37.93.ovpn">链式</a></td></tr>
+<tr><td>9</td><td>RO Romania</td><td>217.138.212.62</td><td>603.5 Mbps</td><td>3 ms</td><td>179 ms</td><td><a href="ovpn/09-RO-217.138.212.62.ovpn">直连</a> · <a href="ovpn-chain/09-RO-217.138.212.62.ovpn">链式</a></td></tr>
+<tr><td>10</td><td>JP Japan</td><td>42.144.229.118</td><td>91.3 Mbps</td><td>4 ms</td><td>180 ms</td><td><a href="ovpn/10-JP-42.144.229.118.ovpn">直连</a> · <a href="ovpn-chain/10-JP-42.144.229.118.ovpn">链式</a></td></tr>
+<tr><td>11</td><td>JP Japan</td><td>160.86.199.142</td><td>460.9 Mbps</td><td>3 ms</td><td>182 ms</td><td><a href="ovpn/11-JP-160.86.199.142.ovpn">直连</a> · <a href="ovpn-chain/11-JP-160.86.199.142.ovpn">链式</a></td></tr>
+<tr><td>12</td><td>JP Japan</td><td>219.100.37.16</td><td>181.9 Mbps</td><td>13 ms</td><td>172 ms</td><td><a href="ovpn/12-JP-219.100.37.16.ovpn">直连</a> · <a href="ovpn-chain/12-JP-219.100.37.16.ovpn">链式</a></td></tr>
 </table>
 </body></html>
