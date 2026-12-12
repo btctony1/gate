@@ -3,9 +3,18 @@
   "remark": "RO-jiakuan-opengw",
   "sstp_host": "opengw.opengw.net",
   "country": "Romania",
-  "exit_ip": "187.15.134.244",
-  "exit_isp": "GSL Networks Pty LTD",
-  "chain_ms": 3409,
-  "verified_at": "2026-12-11 21:17 UTC"
+  "exit_ip": "186.247.39.73",
+  "exit_isp": "PacketHub S.A.",
+  "chain_ms": 1890,
+  "verified_at": "2026-12-12 11:24 UTC"
+ },
+ {
+  "remark": "KR-jiakuan-vpn244093263",
+  "sstp_host": "vpn244093263.opengw.net",
+  "country": "Korea Republic of",
+  "exit_ip": "121.178.149.102",
+  "exit_isp": "Korea Telecom",
+  "chain_ms": 2227,
+  "verified_at": "2026-12-12 11:24 UTC"
  }
 ]
