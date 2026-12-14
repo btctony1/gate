@@ -5,7 +5,16 @@
   "country": "Romania",
   "exit_ip": "187.15.134.163",
   "exit_isp": "GSL Networks Pty LTD",
-  "chain_ms": 2062,
-  "verified_at": "2026-12-13 03:13 UTC"
+  "chain_ms": 2184,
+  "verified_at": "2026-12-14 08:10 UTC"
+ },
+ {
+  "remark": "GD-jiakuan-diamondgnd",
+  "sstp_host": "diamondgnd.opengw.net",
+  "country": "Grenada",
+  "exit_ip": "74.122.88.200",
+  "exit_isp": "Columbus Communications Grenada Ltd.",
+  "chain_ms": 2594,
+  "verified_at": "2026-12-14 08:10 UTC"
  }
 ]
