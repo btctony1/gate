@@ -3,18 +3,9 @@
   "remark": "RO-jiakuan-opengw",
   "sstp_host": "opengw.opengw.net",
   "country": "Romania",
-  "exit_ip": "187.15.134.163",
-  "exit_isp": "GSL Networks Pty LTD",
-  "chain_ms": 2184,
-  "verified_at": "2026-12-14 08:10 UTC"
- },
- {
-  "remark": "GD-jiakuan-diamondgnd",
-  "sstp_host": "diamondgnd.opengw.net",
-  "country": "Grenada",
-  "exit_ip": "74.122.88.200",
-  "exit_isp": "Columbus Communications Grenada Ltd.",
-  "chain_ms": 2594,
-  "verified_at": "2026-12-14 08:10 UTC"
+  "exit_ip": "186.247.41.50",
+  "exit_isp": "PacketHub S.A.",
+  "chain_ms": 1976,
+  "verified_at": "2026-12-15 05:33 UTC"
  }
 ]
