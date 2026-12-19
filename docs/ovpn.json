@@ -1,33 +1,33 @@
 [
  {
-  "remark": "US-jiakuan-70.189.147.129",
-  "remote_host": "70.189.147.129",
-  "remote_port": 1838,
-  "country": "United States",
-  "exit_ip": "70.189.147.129",
-  "exit_isp": "Cox Communications Inc.",
-  "verified_at": "2026-12-18 23:03 UTC",
-  "file": "01-US-70.189.147.129.ovpn"
+  "remark": "CA-jiakuan-184.68.30.116",
+  "remote_host": "184.68.30.116",
+  "remote_port": 1697,
+  "country": "Canada",
+  "exit_ip": "184.68.30.115",
+  "exit_isp": "Shaw Communications",
+  "verified_at": "2026-12-19 01:55 UTC",
+  "file": "01-CA-184.68.30.116.ovpn"
  },
  {
-  "remark": "MX-jiakuan-187.149.99.126",
-  "remote_host": "187.149.99.126",
-  "remote_port": 992,
-  "country": "Mexico",
-  "exit_ip": "187.149.99.126",
-  "exit_isp": "Uninet S.A. de C.V.",
-  "verified_at": "2026-12-18 23:03 UTC",
-  "file": "02-MX-187.149.99.126.ovpn"
+  "remark": "KR-jiakuan-114.205.246.213",
+  "remote_host": "114.205.246.213",
+  "remote_port": 1463,
+  "country": "Korea Republic of",
+  "exit_ip": "114.205.246.213",
+  "exit_isp": "SK Broadband Co Ltd",
+  "verified_at": "2026-12-19 01:55 UTC",
+  "file": "02-KR-114.205.246.213.ovpn"
  },
  {
-  "remark": "RO-jiakuan-217.138.212.62",
-  "remote_host": "217.138.212.62",
-  "remote_port": 443,
-  "country": "Romania",
-  "exit_ip": "187.15.134.229",
-  "exit_isp": "GSL Networks Pty LTD",
-  "verified_at": "2026-12-18 23:03 UTC",
-  "file": "03-RO-217.138.212.62.ovpn"
+  "remark": "TH-jiakuan-27.130.65.174",
+  "remote_host": "27.130.65.174",
+  "remote_port": 1897,
+  "country": "Thailand",
+  "exit_ip": "27.130.65.174",
+  "exit_isp": "Advanced Wireless Network Company Limited",
+  "verified_at": "2026-12-19 01:55 UTC",
+  "file": "03-TH-27.130.65.174.ovpn"
  },
  {
   "remark": "KR-jiakuan-125.129.195.230",
@@ -36,47 +36,47 @@
   "country": "Korea Republic of",
   "exit_ip": "125.129.195.230",
   "exit_isp": "Korea Telecom",
-  "verified_at": "2026-12-18 23:03 UTC",
+  "verified_at": "2026-12-19 01:55 UTC",
   "file": "04-KR-125.129.195.230.ovpn"
  },
  {
-  "remark": "KR-jiakuan-221.162.188.86",
-  "remote_host": "221.162.188.86",
+  "remark": "KR-jiakuan-112.214.34.62",
+  "remote_host": "112.214.34.62",
+  "remote_port": 1743,
+  "country": "Korea Republic of",
+  "exit_ip": "112.214.34.62",
+  "exit_isp": "DLIVE",
+  "verified_at": "2026-12-19 01:55 UTC",
+  "file": "05-KR-112.214.34.62.ovpn"
+ },
+ {
+  "remark": "KR-jiakuan-14.35.43.240",
+  "remote_host": "14.35.43.240",
   "remote_port": 995,
   "country": "Korea Republic of",
-  "exit_ip": "128.134.220.216",
+  "exit_ip": "59.15.56.175",
   "exit_isp": "Korea Telecom",
-  "verified_at": "2026-12-18 23:03 UTC",
-  "file": "05-KR-221.162.188.86.ovpn"
+  "verified_at": "2026-12-19 01:55 UTC",
+  "file": "06-KR-14.35.43.240.ovpn"
  },
  {
-  "remark": "KR-jiakuan-14.41.61.73",
-  "remote_host": "14.41.61.73",
-  "remote_port": 1513,
-  "country": "Korea Republic of",
-  "exit_ip": "14.41.61.73",
-  "exit_isp": "Korea Telecom",
-  "verified_at": "2026-12-18 23:03 UTC",
-  "file": "06-KR-14.41.61.73.ovpn"
- },
- {
-  "remark": "KR-jiakuan-180.65.115.39",
-  "remote_host": "180.65.115.39",
+  "remark": "KR-jiakuan-121.184.58.230",
+  "remote_host": "121.184.58.230",
   "remote_port": 995,
   "country": "Korea Republic of",
-  "exit_ip": "180.65.115.60",
-  "exit_isp": "SK Broadband Co Ltd",
-  "verified_at": "2026-12-18 23:03 UTC",
-  "file": "07-KR-180.65.115.39.ovpn"
+  "exit_ip": "121.184.58.193",
+  "exit_isp": "Korea Telecom",
+  "verified_at": "2026-12-19 01:55 UTC",
+  "file": "07-KR-121.184.58.230.ovpn"
  },
  {
-  "remark": "JP-jiakuan-126.26.225.118",
-  "remote_host": "126.26.225.118",
-  "remote_port": 1210,
-  "country": "Japan",
-  "exit_ip": "126.26.225.118",
-  "exit_isp": "SoftBank Corp.",
-  "verified_at": "2026-12-18 23:03 UTC",
-  "file": "08-JP-126.26.225.118.ovpn"
+  "remark": "KR-jiakuan-1.223.216.162",
+  "remote_host": "1.223.216.162",
+  "remote_port": 1363,
+  "country": "Korea Republic of",
+  "exit_ip": "1.223.216.162",
+  "exit_isp": "LG DACOM Corporation",
+  "verified_at": "2026-12-19 01:55 UTC",
+  "file": "08-KR-1.223.216.162.ovpn"
  }
 ]
