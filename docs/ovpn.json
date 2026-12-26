@@ -1,32 +1,122 @@
 [
  {
-  "remark": "KR-jiakuan-14.51.78.110",
-  "remote_host": "14.51.78.110",
-  "remote_port": 995,
-  "country": "Korea Republic of",
-  "exit_ip": "118.36.44.202",
-  "exit_isp": "Korea Telecom",
-  "verified_at": "2026-12-25 23:49 UTC",
-  "file": "01-KR-14.51.78.110.ovpn"
+  "remark": "JP-jiakuan-120.75.69.71",
+  "remote_host": "120.75.69.71",
+  "remote_port": 1996,
+  "country": "Japan",
+  "exit_ip": "120.75.69.71",
+  "exit_isp": "Sony Network Communications Inc.",
+  "verified_at": "2026-12-26 03:49 UTC",
+  "file": "01-JP-120.75.69.71.ovpn"
  },
  {
-  "remark": "KR-jiakuan-221.155.252.231",
-  "remote_host": "221.155.252.231",
-  "remote_port": 995,
-  "country": "Korea Republic of",
-  "exit_ip": "14.58.92.253",
-  "exit_isp": "Korea Telecom",
-  "verified_at": "2026-12-25 23:49 UTC",
-  "file": "02-KR-221.155.252.231.ovpn"
+  "remark": "JP-jiakuan-113.153.66.199",
+  "remote_host": "113.153.66.199",
+  "remote_port": 1267,
+  "country": "Japan",
+  "exit_ip": "113.153.66.199",
+  "exit_isp": "DION (KDDI CORPORATION)",
+  "verified_at": "2026-12-26 03:49 UTC",
+  "file": "02-JP-113.153.66.199.ovpn"
  },
  {
-  "remark": "RO-jiakuan-217.138.212.62",
-  "remote_host": "217.138.212.62",
+  "remark": "JP-jiakuan-126.28.236.144",
+  "remote_host": "126.28.236.144",
+  "remote_port": 1884,
+  "country": "Japan",
+  "exit_ip": "126.28.236.144",
+  "exit_isp": "SoftBank Corp.",
+  "verified_at": "2026-12-26 03:49 UTC",
+  "file": "03-JP-126.28.236.144.ovpn"
+ },
+ {
+  "remark": "JP-jiakuan-126.76.229.97",
+  "remote_host": "126.76.229.97",
+  "remote_port": 1528,
+  "country": "Japan",
+  "exit_ip": "126.76.229.97",
+  "exit_isp": "SoftBank Corp.",
+  "verified_at": "2026-12-26 03:49 UTC",
+  "file": "04-JP-126.76.229.97.ovpn"
+ },
+ {
+  "remark": "KR-jiakuan-218.147.108.58",
+  "remote_host": "218.147.108.58",
+  "remote_port": 995,
+  "country": "Korea Republic of",
+  "exit_ip": "121.137.159.31",
+  "exit_isp": "Korea Telecom",
+  "verified_at": "2026-12-26 03:49 UTC",
+  "file": "05-KR-218.147.108.58.ovpn"
+ },
+ {
+  "remark": "KR-jiakuan-211.196.123.188",
+  "remote_host": "211.196.123.188",
+  "remote_port": 995,
+  "country": "Korea Republic of",
+  "exit_ip": "119.205.53.241",
+  "exit_isp": "Korea Telecom",
+  "verified_at": "2026-12-26 03:49 UTC",
+  "file": "06-KR-211.196.123.188.ovpn"
+ },
+ {
+  "remark": "JP-jiakuan-126.117.114.178",
+  "remote_host": "126.117.114.178",
+  "remote_port": 1686,
+  "country": "Japan",
+  "exit_ip": "126.117.114.178",
+  "exit_isp": "SoftBank Corp.",
+  "verified_at": "2026-12-26 03:49 UTC",
+  "file": "07-JP-126.117.114.178.ovpn"
+ },
+ {
+  "remark": "KR-jiakuan-211.230.60.16",
+  "remote_host": "211.230.60.16",
+  "remote_port": 1499,
+  "country": "Korea Republic of",
+  "exit_ip": "211.230.60.16",
+  "exit_isp": "Korea Telecom",
+  "verified_at": "2026-12-26 03:49 UTC",
+  "file": "08-KR-211.230.60.16.ovpn"
+ },
+ {
+  "remark": "KR-jiakuan-121.168.148.199",
+  "remote_host": "121.168.148.199",
+  "remote_port": 995,
+  "country": "Korea Republic of",
+  "exit_ip": "121.168.148.160",
+  "exit_isp": "Korea Telecom",
+  "verified_at": "2026-12-26 03:49 UTC",
+  "file": "09-KR-121.168.148.199.ovpn"
+ },
+ {
+  "remark": "JP-jiakuan-119.230.108.83",
+  "remote_host": "119.230.108.83",
+  "remote_port": 1621,
+  "country": "Japan",
+  "exit_ip": "119.230.108.83",
+  "exit_isp": "OPTAGE Inc.",
+  "verified_at": "2026-12-26 03:49 UTC",
+  "file": "10-JP-119.230.108.83.ovpn"
+ },
+ {
+  "remark": "KR-jiakuan-14.43.183.111",
+  "remote_host": "14.43.183.111",
+  "remote_port": 995,
+  "country": "Korea Republic of",
+  "exit_ip": "121.158.228.248",
+  "exit_isp": "Korea Telecom",
+  "verified_at": "2026-12-26 03:49 UTC",
+  "file": "11-KR-14.43.183.111.ovpn"
+ },
+ {
+  "remark": "GD-jiakuan-74.122.88.200",
+  "remote_host": "74.122.88.200",
   "remote_port": 443,
-  "country": "Romania",
-  "exit_ip": "186.247.41.59",
-  "exit_isp": "PacketHub S.A.",
-  "verified_at": "2026-12-25 23:49 UTC",
-  "file": "03-RO-217.138.212.62.ovpn"
+  "country": "Grenada",
+  "exit_ip": "74.122.88.200",
+  "exit_isp": "Columbus Communications Grenada Ltd.",
+  "verified_at": "2026-12-26 03:49 UTC",
+  "file": "12-GD-74.122.88.200.ovpn"
  }
 ]
